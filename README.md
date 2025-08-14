@@ -1,4 +1,4 @@
-# Code for the "" paper
+# Code for the *"Interpreting convolutional neural networks to study wide-field amacrine cell inhibition in the retina"* paper
 
 # Instalation
 1. Clone the repository
