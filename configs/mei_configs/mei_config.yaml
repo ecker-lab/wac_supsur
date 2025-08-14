@@ -1,0 +1,8 @@
+cell_index: 0
+optimizer: 'SGD'
+norm_value: 3.5
+init_variance: 0.01
+lr: 5.0
+postprocessing: 'pnorm'
+data_type: 'marmoset'
+

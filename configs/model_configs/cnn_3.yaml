@@ -1,0 +1,39 @@
+config_file:
+  "config_s4_fixed_r14"
+retina_index:
+  "01" # or '04' depending on whether training Retina or Retina 2
+lr: 0.005
+num_of_trials: 20
+epochs: 1000
+batch_size: 32
+hard_coded_trials: "7 11 6 1 2 8 3 17 16 0 12 18 13;4 14 5 15"
+spatial_dilation: 1
+model_seed: 0 # also 2, 3 and 4 for the different architectures in the ensemble when training on retina '01' seeds 14, 24, 34 and 44 when training on retina '04'
+final_nonlinearity: 1
+gamma: 48.0
+gamma_temp:
+hidden_channels: "16 32 64"
+hidden_spatial_dilation: 1
+hidden_temporal_dilation: 1
+increasing_dilations: 1
+groups: 1
+stride: 1
+l1: 0.0
+l2: 0.0
+layers: 3
+num_of_frames: 35
+spatial_hidden_kernel_size: 7
+temporal_hidden_kernel_size: 3
+time_chunk: 70
+spatial_input_kernel_size: 17
+stimulus_seed: 0
+temporal_dilation: 1
+wandb: 1
+explainable_variance_threshold: 0.15
+multi_nonlin: 0
+fancy_nonlin: 1
+batch_norm: b
+directory_prefix: "sup_sur_cnn_nm"
+stopper_patience: 20
+scheluer_patience: 10
+

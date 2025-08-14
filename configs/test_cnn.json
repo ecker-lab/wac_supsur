@@ -1,0 +1,14 @@
+{
+    "retina_index": "04",
+    "data_type": "marmoset",
+    "seeds": [2],
+    "seed_str": "2",
+    "filenames": ["2025-08-12_ruby-totem-364"],
+    "filenames_str": "",
+    "setting": "nm",
+    "model_fn": "models.MultiRetinalFactorizedEncoder.build_trained",
+    "mei_dir_prefix": "test_cnn",
+    "directory_prefix": "sup_sur_cnn_nm",
+    "config_dict_file": "config_s4_fixed_r14"
+
+}

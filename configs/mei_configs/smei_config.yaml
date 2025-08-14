@@ -1,0 +1,17 @@
+cell_index: 0
+optimizer: 'SGD'
+e_mei_norm: '3.5'
+e_mei_np: 1
+e_mei_iv: 0.01
+e_mei_seed: 'None'
+e_mei_lr: 5.0
+norm_scaler: 2
+init_variance: 0.01
+lr: 3
+suppressive: 1
+flip_mei: 0
+mei_size_estimation: cell_type_size
+mei_size_estimation_scaler: 1.25
+new_mei_norm: -1
+postprocessing: 'pnorm'
+sigma: 0.5
