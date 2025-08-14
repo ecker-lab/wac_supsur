@@ -45,7 +45,7 @@ We use data from both retinas. *Retina 1* corresponds to `20220412_SN_252MEA6010
     * It's necessary to append the fixations from the two seeds (2022 and 2023) into a single file
     * Because we are training on a subsampled version of the data, the centers of the fixations need to be recomputed using the `change_fixation_file_based_on_resizing_ratio` function in `datasets/natural_stimuli/create_dataset.py`
     * The first 5100 frames of the fixation files are the test set
-    * The fixation file used to train the models in this paper, with the stimulus subsampled 4 times, is in `configs` as `fixations_2022_2023`
+    * The fixation file used to train the models in this paper, with the stimulus subsampled 4 times, is in `configs` as `fixations_2022_2023.txt`
 2. STAs
    * The spike-triggered averages (STAs) are computed from the responses to the white noise stimulus in the same data repository
    * They are available in the `stas` folder of the white noise part of the dataset
