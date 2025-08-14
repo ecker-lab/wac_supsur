@@ -1,0 +1,9 @@
+[submodule "submodules/nnvision"]
+	path = submodules/nnvision
+	url = git@github.com:sinzlab/nnvision.git
+[submodule "submodules/neuralpredictors"]
+	path = submodules/neuralpredictors
+	url = git@github.com:sinzlab/neuralpredictors.git
+[submodule "submodules/nnfabrik"]
+	path = submodules/nnfabrik
+	url = git@github.com:sinzlab/nnfabrik.git
